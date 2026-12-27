@@ -38,7 +38,7 @@ app.use((err, req, res, next) => {
 });
 
 const PORT = process.env.PORT || 5000;
-
+//Test
 mongoose.connect(process.env.MONGODB_URI)
   .then(() => {
     console.log("MongoDB Atlas connected");
